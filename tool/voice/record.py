@@ -16,8 +16,7 @@ _o = ort.SessionOptions(); _o.intra_op_num_threads = int(os.environ.get('THREADS
 K = Kokoro.from_session(ort.InferenceSession(str(MODEL / 'kokoro-v1.0.onnx'), _o, providers=['CPUExecutionProvider']), str(MODEL / 'voices-v1.0.bin'))
 mix = lambda m: sum(K.get_voice_style(v) * w for v, w in m.items())
 # style, depth (lower than 1 is deeper), language
-MAIN = {'narrator': (dict(bm_fable=.5, bm_george=.5), 1.05, 'en-gb')  # Edmund, chosen by the owner
-        , 'divine': (dict(am_onyx=.7, bm_george=.3), .91, 'en-us'), 'jesus': (dict(am_michael=.75, af_heart=.25), .96, 'en-us')}
+MAIN = {'narrator': (dict(bm_george=.5, am_onyx=.3, am_michael=.2), .95, 'en-us'), 'divine': (dict(am_onyx=.7, bm_george=.3), .91, 'en-us'), 'jesus': (dict(am_michael=.75, af_heart=.25), .96, 'en-us')}
 MEN = json.loads((HERE / 'voices_m.json').read_text()); WOMEN = json.loads((HERE / 'voices_f.json').read_text())
 # people who often speak with one another never share a voice; everyone else is given one by name
 SET = {n: i for i, l in enumerate(['Moses Peter Ahab Gideon Philip', 'Isaac Aaron Samson Andrew Festus Hezekiah', 'Jacob Joab Nathan Thomas Bildad', 'Esau Goliath Jehu Barnabas', 'Judah Elijah Paul Eliphaz Nehemiah', 'Joseph Jonathan Daniel Stephen', 'Pharaoh Saul Nebuchadnezzar Pilate Naaman', 'Joshua Zophar Rehoboam Cornelius', 'Laban Eli Boaz Haman Caiaphas', 'David Jonah Nathanael Ananias', 'Abraham Samuel Solomon Isaiah Elihu', 'Lot Absalom John Titus Gehazi', 'Balaam Abner Ezekiel Nicodemus', 'Noah Caleb Elisha Jeremiah Zacharias', 'Job Abimelech Xerxes Satan Herod']) for n in l.split()}
@@ -25,7 +24,7 @@ GIRL = {n: i for i, l in enumerate(['Sarah Martha', 'Rebekah Mary', 'Rachel Deli
 
 
 # chosen one by one: style, depth, language, how loud, how fast
-OWN = {'Eve': (dict(af_heart=.6, af_nicole=.4), 1.0, 'en-us', .78, .93)}
+OWN = {'Eve': (dict(af_heart=.5, af_nicole=.5), 1.0, 'en-us', .70, .91)}
 
 
 def base(name):
@@ -99,9 +98,9 @@ def hall(a, wet, long=1.8, cut=2400):
 def echo(a):
     """Only for God: small and clear, never over the words."""
     o = a.copy(); f = np.fft.rfft(a); q = np.fft.rfftfreq(len(a), 1 / R); s = np.fft.irfft(f / np.sqrt(1 + (q / 1900) ** 4), len(a))
-    for i, g in ((1, .44), (2, .25), (3, .13), (4, .06)):
+    for i, g in ((1, .52), (2, .32), (3, .18), (4, .09)):
         d = int(.33 * i * R); o[d:] += g * s[:-d]
-    return hall(o, .27)
+    return hall(o, .32)
 
 
 def one(style, speed, depth, gain, shake, lang, text):
