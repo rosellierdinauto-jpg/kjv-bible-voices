@@ -1,0 +1,10 @@
+# KJV Bible voices
+
+Reads the whole King James Bible aloud, with a voice for each person, for the free [KJV Holy Bible app](https://thekingdomstewards.org/apps/) of The Kingdom Stewards.
+
+- The words are the King James Version, unchanged.
+- Voices: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), run with [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT). They are computer voices, not recordings of people.
+- Who speaks each part: MACULA Quotation and Speaker Data, © 2023 Clear Bible, Inc., CC BY 4.0, moved to the verse numbers of the KJV, with corrections of our own in `tool/voice/fixes.txt`.
+- The melodies and the soft sounds are made by the scripts here.
+
+The recordings may be shared freely. Please keep this page's credits with them.

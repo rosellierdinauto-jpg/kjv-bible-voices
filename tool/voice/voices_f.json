@@ -1,0 +1,137 @@
+[
+ {
+  "name": "Grace",
+  "mix": {
+   "bf_alice": 0.5,
+   "af_alloy": 0.5
+  },
+  "depth": 0.94,
+  "lang": "en-us"
+ },
+ {
+  "name": "Clara",
+  "mix": {
+   "af_aoede": 0.5,
+   "af_sky": 0.5
+  },
+  "depth": 0.94,
+  "lang": "en-us"
+ },
+ {
+  "name": "Rose",
+  "mix": {
+   "af_sarah": 0.5,
+   "bf_isabella": 0.5
+  },
+  "depth": 0.94,
+  "lang": "en-us"
+ },
+ {
+  "name": "Helen",
+  "mix": {
+   "af_bella": 0.4,
+   "af_jessica": 0.6
+  },
+  "depth": 0.94,
+  "lang": "en-us"
+ },
+ {
+  "name": "Alma",
+  "mix": {
+   "bf_lily": 0.6,
+   "bf_emma": 0.4
+  },
+  "depth": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "name": "Ivy",
+  "mix": {
+   "bf_alice": 0.5,
+   "af_aoede": 0.5
+  },
+  "depth": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "name": "Nora",
+  "mix": {
+   "af_sky": 0.5,
+   "bf_lily": 0.5
+  },
+  "depth": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "name": "Faith",
+  "mix": {
+   "af_alloy": 0.5,
+   "bf_isabella": 0.5
+  },
+  "depth": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "name": "Hope",
+  "mix": {
+   "af_nova": 0.5,
+   "af_river": 0.5
+  },
+  "depth": 0.94,
+  "lang": "en-us"
+ },
+ {
+  "name": "Edith",
+  "mix": {
+   "bf_emma": 0.4,
+   "af_kore": 0.6
+  },
+  "depth": 0.94,
+  "lang": "en-us"
+ },
+ {
+  "name": "June",
+  "mix": {
+   "af_kore": 0.5,
+   "af_sarah": 0.5
+  },
+  "depth": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "name": "Violet",
+  "mix": {
+   "af_alloy": 0.5,
+   "af_sarah": 0.5
+  },
+  "depth": 0.97,
+  "lang": "en-us"
+ },
+ {
+  "name": "Lucy",
+  "mix": {
+   "af_jessica": 0.5,
+   "af_bella": 0.5
+  },
+  "depth": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "name": "Mabel",
+  "mix": {
+   "af_river": 0.5,
+   "af_alloy": 0.5
+  },
+  "depth": 1.03,
+  "lang": "en-us"
+ },
+ {
+  "name": "Joy",
+  "mix": {
+   "bf_isabella": 0.5,
+   "af_river": 0.5
+  },
+  "depth": 1.0,
+  "lang": "en-us"
+ }
+]

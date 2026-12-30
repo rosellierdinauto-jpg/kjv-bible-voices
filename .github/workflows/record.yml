@@ -1,0 +1,81 @@
+name: Record the Bible
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Only these chapters, one a line or parted by ; (empty: the whole Bible)'
+        required: false
+        default: ''
+      name:
+        description: Name of the release
+        required: true
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.p.outputs.list }}
+    steps:
+      - id: p
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          if [ -n "$ONLY" ]; then echo 'list=[0]' >> "$GITHUB_OUTPUT"; else echo "list=$(seq -s, 0 19 | sed 's/^/[/;s/$/]/')" >> "$GITHUB_OUTPUT"; fi
+  read:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.plan.outputs.list) }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - env:
+          ONLY: ${{ inputs.only }}
+          PART: ${{ matrix.part }}
+          KOKORO: /tmp/kokoro
+        run: |
+          set -e
+          sudo apt-get install -y -q ffmpeg > /dev/null
+          python3 -m venv /tmp/v && . /tmp/v/bin/activate && pip install -q -r requirements.txt
+          mkdir -p $KOKORO out && cd $KOKORO
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -sSfL --retry 5 -O "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"; done
+          sha256sum -c "$GITHUB_WORKSPACE/tool/voice/model.sha256"
+          cd "$GITHUB_WORKSPACE"; nproc
+          if [ -n "$ONLY" ]; then echo "$ONLY" | tr ';' '\n' | sed 's/^ *//;s/ *$//;/^$/d' > list.txt; else python3 tool/voice/plan.py 20 "$PART" > list.txt; fi
+          mapfile -t L < list.txt; python3 tool/voice/record.py out "${L[@]}"
+      - name: Listen back
+        continue-on-error: true
+        timeout-minutes: 120
+        run: |
+          . /tmp/v/bin/activate && pip install -q faster-whisper==1.2.1 && python3 tool/voice/listen.py out "out/heard-${{ matrix.part }}.txt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: part-${{ matrix.part }}
+          path: out
+          compression-level: 0
+          retention-days: 5
+  pack:
+    needs: read
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          path: all
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: ${{ inputs.name }}
+        run: |
+          set -e
+          python3 tool/voice/pack.py all packed
+          cat all/heard-*.txt | sort -n > packed/heard.txt || true; head -40 packed/heard.txt; rm -f packed/.x
+          ls -la packed | head -80
+          gh release create "$NAME" --title "$NAME" --notes "KJV read aloud. See the README for credits." packed/*

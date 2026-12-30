@@ -1,0 +1,137 @@
+[
+ {
+  "name": "Arthur",
+  "mix": {
+   "bm_fable": 0.5,
+   "bm_george": 0.5
+  },
+  "depth": 0.92,
+  "lang": "en-gb"
+ },
+ {
+  "name": "Edmund",
+  "mix": {
+   "bm_fable": 0.5,
+   "bm_george": 0.5
+  },
+  "depth": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "name": "Walter",
+  "mix": {
+   "am_adam": 0.4,
+   "bm_lewis": 0.6
+  },
+  "depth": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "name": "Henry",
+  "mix": {
+   "am_puck": 0.4,
+   "am_fenrir": 0.6
+  },
+  "depth": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "name": "Charles",
+  "mix": {
+   "am_michael": 0.5,
+   "am_onyx": 0.5
+  },
+  "depth": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "name": "Martin",
+  "mix": {
+   "am_eric": 0.6,
+   "am_liam": 0.4
+  },
+  "depth": 0.92,
+  "lang": "en-us"
+ },
+ {
+  "name": "Victor",
+  "mix": {
+   "am_adam": 0.5,
+   "am_onyx": 0.5
+  },
+  "depth": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "name": "Oliver",
+  "mix": {
+   "am_fenrir": 0.5,
+   "am_eric": 0.5
+  },
+  "depth": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "name": "Robert",
+  "mix": {
+   "bm_fable": 0.5,
+   "am_eric": 0.5
+  },
+  "depth": 0.98,
+  "lang": "en-us"
+ },
+ {
+  "name": "Hugh",
+  "mix": {
+   "bm_daniel": 0.5,
+   "bm_lewis": 0.5
+  },
+  "depth": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "name": "Edwin",
+  "mix": {
+   "bm_george": 0.5,
+   "am_adam": 0.5
+  },
+  "depth": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "name": "Francis",
+  "mix": {
+   "am_michael": 0.6,
+   "bm_george": 0.4
+  },
+  "depth": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "name": "Albert",
+  "mix": {
+   "am_liam": 0.5,
+   "am_echo": 0.5
+  },
+  "depth": 0.95,
+  "lang": "en-us"
+ },
+ {
+  "name": "Harold",
+  "mix": {
+   "bm_fable": 0.5,
+   "bm_lewis": 0.5
+  },
+  "depth": 0.95,
+  "lang": "en-gb"
+ },
+ {
+  "name": "Vincent",
+  "mix": {
+   "bm_fable": 0.6,
+   "am_onyx": 0.4
+  },
+  "depth": 0.92,
+  "lang": "en-gb"
+ }
+]
