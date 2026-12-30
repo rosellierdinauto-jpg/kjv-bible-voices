@@ -1,0 +1,890 @@
+{
+"aarons-rod": {
+"god": "god"
+},
+"abigail": {
+"nabal": "bad",
+"david": "young",
+"abigail": "woman"
+},
+"abram-rescues-lot": {
+"mel": "king",
+"rex": "bad"
+},
+"all-things-new": {
+"john": "old",
+"god": "god",
+"jesus": "jesus"
+},
+"ananias": {
+"god": "god",
+"ana": "man"
+},
+"ark-comes-home": {
+"phil": "bad"
+},
+"armour-of-god": {
+"paul": "man2"
+},
+"asa": {
+"asa": "king"
+},
+"balaam-donkey": {
+"balak": "king",
+"god": "god",
+"donkey": "donkey",
+"balaam": "man2",
+"angel": "angel"
+},
+"basket-escape": {
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"bent-woman": {
+"jesus": "jesus",
+"ruler": "man3"
+},
+"bethesda": {
+"jesus": "jesus",
+"joe": "old",
+"phar": "man3"
+},
+"bethlehem-water": {
+"david": "man2"
+},
+"birds-lilies": {
+"jesus": "jesus"
+},
+"bitter-water": {
+"god": "god",
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"blind-army": {
+"syr": "bad",
+"lad": "young",
+"elisha": "man2",
+"isr": "king"
+},
+"born-blind": {
+"peter": "man",
+"jesus": "jesus",
+"ben": "young",
+"phar": "old"
+},
+"brave-midwives": {
+"pharaoh": "bad",
+"shiphrah": "woman"
+},
+"breakfast-shore": {
+"peter": "man",
+"jesus": "jesus",
+"john": "man2"
+},
+"bronze-serpent": {
+"dan": "man2",
+"god": "god"
+},
+"burned-scroll": {
+"god": "god"
+},
+"cain-abel": {
+"god": "god",
+"cain": "man2"
+},
+"caleb-mountain": {
+"caleb": "old"
+},
+"canaanite-mother": {
+"mum": "woman",
+"peter": "man",
+"jesus": "jesus"
+},
+"centurion": {
+"eld": "old",
+"fri": "man2",
+"jesus": "jesus"
+},
+"chariot-of-fire": {
+"elijah": "man3",
+"elisha": "man2"
+},
+"clean-temple": {
+"jesus": "jesus",
+"tim": "boy",
+"phar": "old"
+},
+"cloud-and-fire": {},
+"coat-of-colours": {
+"joseph": "young",
+"judah": "man2",
+"simeon": "man3",
+"reuben": "man"
+},
+"coin-in-fish": {
+"tax": "man2",
+"peter": "man",
+"jesus": "jesus"
+},
+"cornelius": {
+"ang": "angel",
+"god": "god",
+"peter": "man"
+},
+"crossing-jordan": {
+"joshua": "man2",
+"god": "god"
+},
+"cyrus": {
+"cyrus": "king"
+},
+"daniel-vegetables": {
+"chief": "man3",
+"dan": "young"
+},
+"david-anointed": {
+"god": "god",
+"samuel": "old",
+"jesse": "man3"
+},
+"david-cave": {
+"abi": "man",
+"david": "young",
+"saul": "king"
+},
+"david-dances": {
+"michal": "queen",
+"david": "man2"
+},
+"david-goliath": {
+"goliath": "giant",
+"eliab": "man",
+"david": "boy",
+"saul": "king"
+},
+"david-jonathan": {
+"david": "young",
+"jon": "man2"
+},
+"davids-harp": {
+"serv": "man",
+"saul": "king"
+},
+"deaf-man": {
+"jesus": "jesus",
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"deborah": {
+"deborah": "woman",
+"barak": "man"
+},
+"dorcas": {
+"peter": "man"
+},
+"dream-statue": {
+"wiz": "old",
+"dan": "young",
+"neb": "king"
+},
+"dry-bones": {
+"god": "god",
+"zek": "man2"
+},
+"ebenezer": {
+"samuel": "old",
+"dan": "man"
+},
+"elijah-raises-son": {
+"widow": "woman",
+"elijah": "man3"
+},
+"emmaus": {
+"jesus": "jesus",
+"cleo": "man",
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"esau-stew": {
+"esau": "man",
+"jacob": "man2"
+},
+"escape-egypt": {
+"ang": "angel"
+},
+"eutychus": {
+"paul": "man2"
+},
+"ezra-reads": {
+"neh": "man3",
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"five-sisters": {
+"mahlah": "woman",
+"god": "god"
+},
+"floating-axe": {
+"ben": "man",
+"elisha": "old",
+"dan": "young"
+},
+"four-lepers": {
+"joe": "man"
+},
+"four-thousand": {
+"jesus": "jesus",
+"peter": "man"
+},
+"friend-at-midnight": {
+"ben": "man",
+"joe": "man2",
+"jesus": "jesus"
+},
+"frogs": {
+"god": "god",
+"pharaoh": "bad",
+"moses": "man"
+},
+"gabriel-mary": {
+"gab": "angel",
+"mary": "woman"
+},
+"gethsemane": {
+"jesus": "jesus"
+},
+"gibeon-trick": {
+"gib": "bad",
+"joshua": "man2"
+},
+"gideons-fleece": {
+"angel": "angel",
+"gideon": "young",
+"god": "god"
+},
+"golden-calf": {
+"dan": "man2",
+"aaron": "man3",
+"god": "god",
+"joshua": "young",
+"moses": "man"
+},
+"good-shepherd": {
+"jesus": "jesus"
+},
+"great-commission": {
+"jesus": "jesus"
+},
+"great-supper": {
+"jesus": "jesus",
+"serv": "man",
+"abe": "man2",
+"bob": "bad",
+"cal": "young",
+"host": "man3"
+},
+"hagar-ishmael": {
+"angel": "angel",
+"hagar": "woman"
+},
+"hands-held-up": {
+"moses": "man"
+},
+"hannah": {
+"elk": "man",
+"hannah": "woman",
+"eli": "old"
+},
+"healing-the-water": {
+"dan": "man",
+"elisha": "man2"
+},
+"help-my-unbelief": {
+"dad": "man",
+"jesus": "jesus"
+},
+"hem-of-garment": {
+"wom": "woman2",
+"jesus": "jesus",
+"peter": "man"
+},
+"hezekiah-letter": {
+"rab": "bad",
+"hez": "king",
+"isa": "old"
+},
+"hidden-treasure": {
+"jesus": "jesus"
+},
+"isaac-born": {
+"sarah": "oldwoman"
+},
+"isaac-wells": {
+"abim": "king",
+"gad": "man3",
+"isaac": "man",
+"god": "god"
+},
+"isaiah-vision": {
+"isa": "man2",
+"ser": "angel",
+"god": "god"
+},
+"jabez": {
+"mum": "woman",
+"jabez": "young"
+},
+"jacob-blessing": {
+"isaac": "old",
+"rebekah": "woman",
+"jacob": "man2",
+"esau": "man"
+},
+"jacob-esau-meet": {
+"esau": "man2",
+"jacob": "man"
+},
+"jacob-rachel": {
+"jacob": "man",
+"laban": "bad"
+},
+"jacob-wrestles": {
+"stranger": "man3",
+"jacob": "man"
+},
+"jeremiah-called": {
+"god": "god",
+"jer": "young"
+},
+"jeremiah-pit": {
+"sheph": "bad",
+"zed": "king",
+"ebed": "man3"
+},
+"jethro-advice": {
+"jethro": "old",
+"moses": "man"
+},
+"joash-chest": {
+"joash": "young"
+},
+"joash-hidden": {
+"ath": "queen",
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"job-whirlwind": {
+"god": "god",
+"job": "man3"
+},
+"job": {
+"serv": "man",
+"job": "man3",
+"wife": "woman"
+},
+"john-baptist": {
+"john": "man2",
+"ann": "woman"
+},
+"john-born": {
+"eli": "oldwoman",
+"ann": "woman",
+"zac": "old"
+},
+"john-patmos": {
+"jesus": "jesus"
+},
+"jonah-gourd": {
+"jonah": "man2",
+"god": "god"
+},
+"jonathan-climbs": {
+"jon": "young",
+"lad": "boy",
+"phil": "bad"
+},
+"joseph-dream": {
+"ang": "angel"
+},
+"joseph-forgives": {
+"joseph": "young",
+"pharaoh": "king",
+"judah": "man",
+"jacob": "old"
+},
+"joseph-prison": {
+"joseph": "young",
+"butler": "man"
+},
+"josiah-book": {
+"hil": "man3",
+"sha": "man2",
+"hul": "woman"
+},
+"king-ate-grass": {
+"angel": "angel",
+"dan": "man2",
+"neb": "king",
+"god": "god"
+},
+"lame-man-gate": {
+"peter": "man"
+},
+"legion": {
+"jesus": "jesus",
+"leg": "bad"
+},
+"leper-touched": {
+"lep": "man3",
+"jesus": "jesus"
+},
+"little-cloud": {
+"elijah": "man3",
+"lad": "boy"
+},
+"lost-coin": {
+"ann": "woman",
+"jesus": "jesus"
+},
+"lost-donkeys": {
+"kish": "old",
+"saul": "man",
+"lad": "boy",
+"god": "god",
+"samuel": "man3",
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"lot-chooses": {
+"abram": "old",
+"god": "god"
+},
+"lydia": {
+"lydia": "woman2"
+},
+"lystra": {
+"paul": "man2",
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"magic-books": {
+"bad": "bad"
+},
+"manasseh": {},
+"manna": {
+"god": "god",
+"moses": "man"
+},
+"mary-anoints": {
+"judas": "bad",
+"jesus": "jesus"
+},
+"mary-elisabeth": {
+"eli": "oldwoman",
+"mary": "woman"
+},
+"mary-garden": {
+"mary": "woman",
+"angel": "angel",
+"jesus": "jesus"
+},
+"mary-martha": {
+"martha": "woman2",
+"jesus": "jesus"
+},
+"matthew": {
+"jesus": "jesus",
+"phar": "old"
+},
+"mephibosheth": {
+"david": "man2",
+"ziba": "man3",
+"meph": "young"
+},
+"miriam-song": {
+"moses": "man",
+"miriam": "woman2"
+},
+"moriah": {
+"abraham": "old",
+"isaac": "boy",
+"angel": "angel"
+},
+"moses-midian": {
+"reuel": "old",
+"zip": "woman"
+},
+"moses-sees-land": {
+"god": "god"
+},
+"mustard-seed": {
+"jesus": "jesus"
+},
+"naboths-vineyard": {
+"ahab": "king",
+"naboth": "man",
+"jez": "queen",
+"elijah": "man3"
+},
+"nathans-lamb": {
+"nathan": "old",
+"david": "man2"
+},
+"nicodemus": {
+"nic": "old",
+"jesus": "jesus"
+},
+"noblemans-son": {
+"nob": "man3",
+"jesus": "jesus",
+"serv": "man"
+},
+"onesimus": {
+"paul": "man2"
+},
+"passover": {
+"god": "god",
+"pharaoh": "bad"
+},
+"pauls-nephew": {
+"jesus": "jesus",
+"paul": "man2",
+"cap": "soldier",
+"lad": "boy"
+},
+"perfume": {
+"jesus": "jesus",
+"sim": "old"
+},
+"persistent-widow": {
+"jesus": "jesus",
+"wid": "woman2",
+"judge": "bad"
+},
+"peter-denies": {
+"peter": "man",
+"jesus": "jesus",
+"maid": "woman2",
+"bob": "man3",
+"joe": "man2"
+},
+"peters-answer": {
+"jesus": "jesus",
+"john": "man2",
+"peter": "man"
+},
+"peters-house": {
+"peter": "man",
+"jesus": "jesus"
+},
+"pharaohs-dreams": {
+"butler": "man",
+"pharaoh": "king",
+"joseph": "young"
+},
+"pharisee-publican": {
+"jesus": "jesus",
+"phar": "man3",
+"tax": "man"
+},
+"philip-ethiopian": {
+"ang": "angel",
+"philip": "man",
+"eth": "man3"
+},
+"poor-wise-man": {
+"sol": "king"
+},
+"potters-house": {
+"god": "god"
+},
+"queen-sheba": {
+"sheba": "queen"
+},
+"rahab": {
+"guard": "soldier",
+"rahab": "woman",
+"sam": "man"
+},
+"rebekah-well": {
+"eliezer": "man3",
+"rebekah": "woman",
+"laban": "man2"
+},
+"rechabites": {
+"jer": "man2",
+"jaaz": "old"
+},
+"rehoboam": {
+"jero": "man",
+"reho": "young",
+"eli": "old",
+"kit": "bad",
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"rich-fool": {
+"dan": "man",
+"jesus": "jesus",
+"rich": "bad",
+"god": "god"
+},
+"rich-young-ruler": {
+"rich": "young",
+"jesus": "jesus",
+"peter": "man"
+},
+"river-temple": {
+"guide": "angel"
+},
+"rod-serpent": {
+"god": "god"
+},
+"samson-lion": {
+"samson": "man",
+"phil": "bad"
+},
+"samson-pillars": {
+"phil": "bad",
+"delilah": "woman",
+"samson": "man"
+},
+"sheep-goats": {
+"jesus": "jesus",
+"ann": "woman"
+},
+"shepherd-psalm": {
+"david": "boy"
+},
+"shepherds": {
+"ang": "angel",
+"ben": "man"
+},
+"shining-face": {
+"god": "god"
+},
+"shunammite": {
+"shu": "woman",
+"elisha": "man2",
+"tim": "boy"
+},
+"silver-cup": {
+"jacob": "old",
+"joseph": "young",
+"judah": "man",
+"steward": "man3"
+},
+"simeon-anna": {
+"simeon": "old"
+},
+"singing-army": {
+"dan": "man2",
+"jeho": "king",
+"jaha": "man",
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"solomons-temple": {
+"sol": "king"
+},
+"sower": {
+"jesus": "jesus"
+},
+"spear-and-water": {
+"david": "young",
+"abishai": "man2",
+"saul": "king"
+},
+"stars-promise": {
+"god": "god",
+"abram": "old"
+},
+"stephen": {
+"stephen": "young"
+},
+"stew-and-loaves": {
+"elisha": "man2",
+"joe": "man2",
+"dan": "man3"
+},
+"still-small-voice": {
+"elijah": "old",
+"angel": "angel",
+"god": "god",
+"whisper": "whisper"
+},
+"sun-stood-still": {
+"gib": "man3",
+"god": "god",
+"joshua": "man2"
+},
+"sundial": {
+"isa": "old",
+"hez": "king"
+},
+"tabernacle": {
+"moses": "man"
+},
+"talents": {
+"jesus": "jesus",
+"abe": "man",
+"boss": "man3",
+"cal": "bad"
+},
+"temple-foundation": {
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"temptation": {
+"bad": "bad",
+"jesus": "jesus"
+},
+"ten-lepers": {
+"jesus": "jesus",
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"ten-virgins": {
+"man3": "man3",
+"bea": "woman2",
+"ann": "girl",
+"jesus": "jesus"
+},
+"the-cross": {
+"jesus": "jesus",
+"thief": "man3",
+"cap": "soldier"
+},
+"thomas": {
+"jesus": "jesus",
+"peter": "man2",
+"thomas": "man"
+},
+"three-visitors": {
+"abraham": "old",
+"visitor": "man3",
+"sarah": "oldwoman"
+},
+"threshing-floor": {
+"gad": "old",
+"araunah": "man3",
+"david": "man2"
+},
+"timothy": {
+"paul": "man2"
+},
+"tower-babel": {
+"ben": "man",
+"asa": "man2",
+"tom": "man3",
+"god": "god"
+},
+"transfiguration": {
+"peter": "man",
+"god": "god",
+"jesus": "jesus"
+},
+"true-vine": {
+"jesus": "jesus"
+},
+"twelve-spies": {
+"moses": "man",
+"dan": "bad",
+"caleb": "man2",
+"joshua": "young"
+},
+"unforgiving-servant": {
+"peter": "man",
+"jesus": "jesus",
+"serv": "bad",
+"joe": "man2",
+"king1": "king"
+},
+"unknown-god": {
+"phil": "old",
+"paul": "man2"
+},
+"uzziah": {
+"aza": "old"
+},
+"vineyard-workers": {
+"boss": "man3",
+"joe": "man2",
+"abe": "man"
+},
+"viper": {
+"mal": "man"
+},
+"washing-feet": {
+"peter": "man",
+"jesus": "jesus"
+},
+"water-rock": {
+"dad": "man2",
+"moses": "man",
+"god": "god"
+},
+"well-in-desert": {
+"hagar": "woman",
+"angel": "angel"
+},
+"wheat-tares": {
+"jesus": "jesus",
+"serv": "man2",
+"farm": "man3"
+},
+"widow-of-nain": {
+"jesus": "jesus",
+"all1": "man",
+"all2": "man3",
+"all3": "old"
+},
+"widows-flour": {
+"elijah": "old",
+"god": "god",
+"widow": "woman"
+},
+"widows-mites": {
+"jesus": "jesus"
+},
+"widows-oil": {
+"widow": "woman",
+"elisha": "man2",
+"tim": "boy"
+},
+"wise-ant": {
+"sol": "king"
+},
+"wise-men": {
+"cas": "old",
+"herod": "bad"
+},
+"withered-hand": {
+"jesus": "jesus"
+},
+"woman-at-well": {
+"jesus": "jesus",
+"sam": "woman"
+},
+"writing-wall": {
+"bel": "bad",
+"qu": "queen",
+"dan": "old"
+},
+"zacharias": {
+"gab": "angel",
+"zac": "old"
+}
+}
