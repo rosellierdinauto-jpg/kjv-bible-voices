@@ -53,7 +53,7 @@ jobs:
         continue-on-error: true
         timeout-minutes: 120
         run: |
-          . /tmp/v/bin/activate && pip install -q faster-whisper==1.2.1 && python3 tool/voice/listen.py out "out/heard-${{ matrix.part }}.txt"
+          . /tmp/v/bin/activate && pip install -q faster-whisper==1.2.1 av==15.1.0 && python3 tool/voice/listen.py out "out/heard-${{ matrix.part }}.txt"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:
@@ -79,6 +79,6 @@ jobs:
         run: |
           set -e
           python3 tool/voice/pack.py all packed
-          cat all/heard-*.txt | sort -n > packed/heard.txt || true; head -40 packed/heard.txt; rm -f packed/.x
+          cat all/heard-*.txt | sort -n > packed/heard.txt || true; head -40 packed/heard.txt; [ -s packed/heard.txt ] || echo none > packed/heard.txt
           ls -la packed | head -80
           gh release create "$NAME" --title "$NAME" --notes "KJV read aloud. See the README for credits." packed/*
