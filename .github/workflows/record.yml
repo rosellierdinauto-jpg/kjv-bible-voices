@@ -39,6 +39,7 @@ jobs:
           ONLY: ${{ inputs.only }}
           PART: ${{ matrix.part }}
           KOKORO: /tmp/kokoro
+          DRY: /tmp/dry
         run: |
           set -e
           sudo apt-get install -y -q ffmpeg > /dev/null
@@ -53,7 +54,7 @@ jobs:
         continue-on-error: true
         timeout-minutes: 120
         run: |
-          . /tmp/v/bin/activate && pip install -q faster-whisper==1.2.1 av==15.1.0 && python3 tool/voice/listen.py out "out/heard-${{ matrix.part }}.txt"
+          . /tmp/v/bin/activate && pip install -q faster-whisper==1.2.1 av==15.1.0 && python3 tool/voice/listen.py /tmp/dry "out/heard-${{ matrix.part }}.txt"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:

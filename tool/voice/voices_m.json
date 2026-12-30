@@ -2,20 +2,21 @@
  {
   "name": "Arthur",
   "mix": {
-   "bm_fable": 0.5,
-   "bm_george": 0.5
+   "am_onyx": 0.6,
+   "am_fenrir": 0.4
   },
-  "depth": 0.92,
-  "lang": "en-gb"
+  "depth": 0.95,
+  "lang": "en-us"
  },
  {
-  "name": "Edmund",
+  "name": "Thomas",
   "mix": {
-   "bm_fable": 0.5,
-   "bm_george": 0.5
+   "bm_george": 0.5,
+   "am_onyx": 0.3,
+   "am_michael": 0.2
   },
-  "depth": 1.05,
-  "lang": "en-gb"
+  "depth": 0.97,
+  "lang": "en-us"
  },
  {
   "name": "Walter",

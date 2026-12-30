@@ -16,11 +16,16 @@ _o = ort.SessionOptions(); _o.intra_op_num_threads = int(os.environ.get('THREADS
 K = Kokoro.from_session(ort.InferenceSession(str(MODEL / 'kokoro-v1.0.onnx'), _o, providers=['CPUExecutionProvider']), str(MODEL / 'voices-v1.0.bin'))
 mix = lambda m: sum(K.get_voice_style(v) * w for v, w in m.items())
 # style, depth (lower than 1 is deeper), language
-MAIN = {'narrator': (dict(bm_george=.5, am_onyx=.3, am_michael=.2), .95, 'en-us'), 'divine': (dict(am_onyx=.7, bm_george=.3), .91, 'en-us'), 'jesus': (dict(am_michael=.75, af_heart=.25), .96, 'en-us')}
+MAIN = {'narrator': (dict(bm_fable=.5, bm_george=.5), 1.05, 'en-gb')  # Edmund, chosen by the owner
+        , 'divine': (dict(am_onyx=.7, bm_george=.3), .91, 'en-us'), 'jesus': (dict(am_michael=.75, af_heart=.25), .96, 'en-us')}
 MEN = json.loads((HERE / 'voices_m.json').read_text()); WOMEN = json.loads((HERE / 'voices_f.json').read_text())
 # people who often speak with one another never share a voice; everyone else is given one by name
 SET = {n: i for i, l in enumerate(['Moses Peter Ahab Gideon Philip', 'Isaac Aaron Samson Andrew Festus Hezekiah', 'Jacob Joab Nathan Thomas Bildad', 'Esau Goliath Jehu Barnabas', 'Judah Elijah Paul Eliphaz Nehemiah', 'Joseph Jonathan Daniel Stephen', 'Pharaoh Saul Nebuchadnezzar Pilate Naaman', 'Joshua Zophar Rehoboam Cornelius', 'Laban Eli Boaz Haman Caiaphas', 'David Jonah Nathanael Ananias', 'Abraham Samuel Solomon Isaiah Elihu', 'Lot Absalom John Titus Gehazi', 'Balaam Abner Ezekiel Nicodemus', 'Noah Caleb Elisha Jeremiah Zacharias', 'Job Abimelech Xerxes Satan Herod']) for n in l.split()}
 GIRL = {n: i for i, l in enumerate(['Sarah Martha', 'Rebekah Mary', 'Rachel Delilah', 'Leah Hannah', 'Ruth Abigail', 'Naomi', 'Eve Esther', 'Deborah Bathsheba', 'Hagar Michal', 'Jezebel Elisabeth']) for n in l.split()}
+
+
+# chosen one by one: style, depth, language, how loud, how fast
+OWN = {'Eve': (dict(af_heart=.6, af_nicole=.4), 1.0, 'en-us', .78, .93)}
 
 
 def base(name):
@@ -36,7 +41,9 @@ def voice(name):
         k = cast.kind(name); b = base(name); one = lambda x, d=1: (mix(x['mix']), x['depth'] * d, x['lang'])
         lady = k == 'f' or k == 'crowd' and 'Female' in (cast._load()[2].get(name, {}).get('Gender') or '')
         n = zlib.crc32(b.encode())
-        if k in MAIN:
+        if b in OWN:
+            m, d, l = OWN[b][:3]; _v[name] = [(mix(m), d, l)]
+        elif k in MAIN:
             m, d, l = MAIN[k]; _v[name] = [(mix(m), d, l)]
         elif k == 'child':
             _v[name] = [one(WOMEN[n % 15], 1.09)]
@@ -92,9 +99,9 @@ def hall(a, wet, long=1.8, cut=2400):
 def echo(a):
     """Only for God: small and clear, never over the words."""
     o = a.copy(); f = np.fft.rfft(a); q = np.fft.rfftfreq(len(a), 1 / R); s = np.fft.irfft(f / np.sqrt(1 + (q / 1900) ** 4), len(a))
-    for i, g in ((1, .30), (2, .14), (3, .06)):
+    for i, g in ((1, .44), (2, .25), (3, .13), (4, .06)):
         d = int(.33 * i * R); o[d:] += g * s[:-d]
-    return hall(o, .18)
+    return hall(o, .27)
 
 
 def one(style, speed, depth, gain, shake, lang, text):
@@ -110,7 +117,9 @@ def one(style, speed, depth, gain, shake, lang, text):
 
 
 def say(name, text, before=''):
-    k = cast.kind(name); speed, gain, shake = feeling(k, text, before); t = clean(text); x = None
+    k = cast.kind(name); speed, gain, shake = feeling(k, text, before); t = clean(text); x = None; own = OWN.get(base(name))
+    if own:
+        speed, gain, shake = speed * own[4], min(gain, 1) * own[3], shake * .5
     for j, (s, d, l) in enumerate(voice(name)):
         a = one(s, speed, d, gain * (.8 if k == 'crowd' else 1), shake, l, t)
         if x is None:
@@ -119,7 +128,7 @@ def say(name, text, before=''):
             a = np.interp(np.linspace(0, len(a) - 1, len(x)), np.arange(len(a)), a) if abs(len(a) / len(x) - 1) < .12 else a
             y = np.zeros(max(len(x), len(a) + 900)); y[:len(x)] += x; y[900:900 + len(a)] += a * .8; x = y
     if k == 'divine':
-        x = echo(np.concatenate([x, np.zeros(int(1.5 * R))]))
+        x = echo(np.concatenate([x, np.zeros(int(1.9 * R))]))
     return x
 
 
@@ -176,7 +185,7 @@ def chapter(book, c, out):
                 continue
             a = say(name, w, before); k = cast.kind(name)
             if k == 'divine':                             # the echo rings on under what follows
-                pieces.append((at, a)); at += len(a) / R - 1.5 + .85
+                pieces.append((at, a)); at += len(a) / R - 1.9 + 1.05
             else:
                 put(a, .30)
             before = w if name == 'narrator' else ''; last = name
@@ -184,6 +193,8 @@ def chapter(book, c, out):
     n = int((at + 2.6) * R); x = np.zeros(n)
     for s, a in pieces:
         i = int(s * R); m = min(len(a), n - i); x[i:i + m] += a[:m]
+    if os.environ.get('DRY'):                             # the voices alone, for listen.py
+        w = Path(os.environ['DRY']) / book; w.mkdir(parents=True, exist_ok=True); sf.write(w / f'{c}.flac', x * min(1, .96 / abs(x).max()), R)
     song = melody(number); song = song / np.sqrt(np.mean(song ** 2)) * .115 * .085; under = np.resize(song, n)
     env = np.convolve(np.abs(x)[::240], np.ones(60) / 60, 'same'); duck = np.interp(np.arange(n), np.arange(len(env)) * 240, 1 - .35 * np.minimum(1, env / .05))
     for a, b, what, loud in SOUND.get(f'{book} {c}', []):

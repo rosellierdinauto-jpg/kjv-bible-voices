@@ -6,7 +6,7 @@ from faster_whisper import WhisperModel
 import cast
 root = Path(sys.argv[1]); m = WhisperModel('base.en', device='cpu', compute_type='int8'); rows = []
 norm = lambda t: re.sub(r"[^a-z ]", '', t.lower().replace('-', ' ')).split()
-for f in sorted(root.glob('*/*.m4a')):
+for f in sorted(root.glob('*/*.flac')):
     b, c = f.parent.name, f.stem; t = json.loads((cast.ROOT / f'assets/bible/{b}.json').read_text())[c]
     want = norm(' '.join(t.values())); segs, _ = m.transcribe(str(f), beam_size=1, vad_filter=False, condition_on_previous_text=False, language='en')
     got = norm(' '.join(s.text for s in segs)); same = sum(x.size for x in SequenceMatcher(None, want, got, autojunk=False).get_matching_blocks())
