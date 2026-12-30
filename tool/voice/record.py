@@ -98,9 +98,9 @@ def hall(a, wet, long=1.8, cut=2400):
 def echo(a):
     """Only for God: small and clear, never over the words."""
     o = a.copy(); f = np.fft.rfft(a); q = np.fft.rfftfreq(len(a), 1 / R); s = np.fft.irfft(f / np.sqrt(1 + (q / 1900) ** 4), len(a))
-    for i, g in ((1, .26), (2, .16), (3, .09), (4, .045)):
+    for i, g in ((1, .13), (2, .08), (3, .045), (4, .02)):
         d = int(.33 * i * R); o[d:] += g * s[:-d]
-    return hall(o, .16)
+    return hall(o, .08)
 
 
 def one(style, speed, depth, gain, shake, lang, text):
